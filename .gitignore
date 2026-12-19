@@ -1,0 +1,33 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+/app/build/
+/app/.cxx/
+.cxx/
+.externalNativeBuild/
+/local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Release signing material & secrets (never commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# Build outputs & local test artifacts
+/dist/
+/captures/
+*.apk
+*.aab
+*.idsig
+
+# Local development plans / scratch (not part of the public source tree)
+/docs/superpowers/plans/
