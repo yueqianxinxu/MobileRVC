@@ -21,6 +21,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Code
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.Bolt
@@ -62,6 +63,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -77,6 +79,7 @@ import com.yueqianxinxu.mobilervc.domain.ModelListPolicy
 import com.yueqianxinxu.mobilervc.domain.CpuBackend
 import com.yueqianxinxu.mobilervc.domain.FOOTER_COPY
 import com.yueqianxinxu.mobilervc.domain.MIT_NOTICE
+import com.yueqianxinxu.mobilervc.domain.REPO_URL
 import com.yueqianxinxu.mobilervc.domain.PreModelState
 import com.yueqianxinxu.mobilervc.domain.RvcModel
 import com.yueqianxinxu.mobilervc.domain.Screen
@@ -1111,6 +1114,29 @@ private fun AboutFooter(modifier: Modifier = Modifier) {
             fontSize = 9.sp,
             letterSpacing = 0.5.sp,
         )
+        Spacer(Modifier.height(9.dp))
+        val uriHandler = LocalUriHandler.current
+        Row(
+            modifier = Modifier
+                .clip(RoundedCornerShape(999.dp))
+                .clickable { runCatching { uriHandler.openUri(REPO_URL) } }
+                .padding(horizontal = 12.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(
+                imageVector = Icons.Rounded.Code,
+                contentDescription = null,
+                tint = Mint,
+                modifier = Modifier.size(14.dp),
+            )
+            Spacer(Modifier.width(6.dp))
+            Text(
+                text = "GitHub 源码与反馈",
+                color = Mint,
+                fontSize = 10.sp,
+                fontWeight = FontWeight.Medium,
+            )
+        }
         Spacer(Modifier.height(9.dp))
         Text(
             text = MIT_NOTICE,

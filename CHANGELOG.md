@@ -46,6 +46,10 @@ apksigner verify --min-sdk-version 23 --verbose dist/MobileRVC-v1.4.3-release.ap
 - **Envelope Ratio**：对照 `change_rms`，按 1 秒窗/0.5 秒 hop 计算输入与输出 RMS 包络，`data *= rms1^(1-rate) * rms2^(rate-1)`。
 - **异常兜底**：索引缺失/损坏/维度不符/解析失败一律 `try-catch` 写 AppLogger 后降级为无索引继续推理，绝不闪退。
 
+### 1.4.4 设置页加入 GitHub 仓库入口
+- 设置页底部新增「GitHub 源码与反馈」入口，点击用系统浏览器打开 https://github.com/yueqianxinxu/MobileRVC 。
+- 新增 `REPO_URL` 常量与对应单测；其余功能不变。
+
 ### 1.4.3 对齐搜索下拉位置
 - `Popup(alignment, offset)` 的偏移是**相对父布局**（字段 Box），1.4.2 又叠加了 `boundsInWindow()` 的绝对坐标，等于把原点算了两遍，向右/向下偏移。
 - 改为相对偏移：`alignment = TopStart`、`offset = (0, 字段高度 + 8dp)`，水平与字段左缘对齐、宽度等于字段宽度。
