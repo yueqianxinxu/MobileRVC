@@ -92,7 +92,7 @@ app/src/test/   164 个 JVM 单元测试（RVC 前处理、拼接、索引、协
 
 ## 开源许可与致谢
 
-本项目以 MIT 许可证发布，见 [`LICENSE`](LICENSE)。
+本项目以 Apache-2.0 许可证发布，见 [`LICENSE`](LICENSE)。
 
 使用的开源组件包括 RVC（MIT）、ONNX Runtime（MIT）、FAISS（MIT）、Jetpack Compose（Apache-2.0）、Haze、Coil 等，版权归各自作者所有。
 
