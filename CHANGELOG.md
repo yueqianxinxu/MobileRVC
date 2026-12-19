@@ -46,6 +46,12 @@ apksigner verify --min-sdk-version 23 --verbose dist/MobileRVC-v1.4.3-release.ap
 - **Envelope Ratio**：对照 `change_rms`，按 1 秒窗/0.5 秒 hop 计算输入与输出 RMS 包络，`data *= rms1^(1-rate) * rms2^(rate-1)`。
 - **异常兜底**：索引缺失/损坏/维度不符/解析失败一律 `try-catch` 写 AppLogger 后降级为无索引继续推理，绝不闪退。
 
+### 1.4.5 项目许可证改为 Apache-2.0
+- 仓库 `LICENSE` 由 MIT 改为 **Apache License 2.0**，新增 `NOTICE` 说明第三方组件许可。
+- 设置页底部声明更新为“本软件以 Apache-2.0 许可发布，基于 RVC (MIT) 与 ONNX Runtime 构建，仅供学习交流。”
+- RVC、ONNX Runtime、FAISS 等第三方组件仍遵循各自许可证（MIT 等）。
+- 版本 1.4.5（versionCode 30）。
+
 ### 1.4.4 设置页加入 GitHub 仓库入口
 - 设置页底部新增「GitHub 源码与反馈」入口，点击用系统浏览器打开 https://github.com/yueqianxinxu/MobileRVC 。
 - 新增 `REPO_URL` 常量与对应单测；其余功能不变。

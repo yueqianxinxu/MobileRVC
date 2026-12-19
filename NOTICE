@@ -1,0 +1,14 @@
+MobileRVC
+Copyright 2026 yueqianxinxu
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full license text.
+
+Third-party components retain their own licenses, including:
+- RVC (Retrieval-based Voice Conversion) — MIT License
+- ONNX Runtime — MIT License
+- FAISS — MIT License
+- Jetpack Compose / AndroidX — Apache License 2.0
+- Haze, Coil and other dependencies — their respective licenses
+
+No voice models, feature indexes or audio samples are distributed with this repository.

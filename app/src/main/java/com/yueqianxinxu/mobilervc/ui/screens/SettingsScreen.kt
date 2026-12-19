@@ -78,7 +78,7 @@ import com.yueqianxinxu.mobilervc.domain.AdvancedSettings
 import com.yueqianxinxu.mobilervc.domain.ModelListPolicy
 import com.yueqianxinxu.mobilervc.domain.CpuBackend
 import com.yueqianxinxu.mobilervc.domain.FOOTER_COPY
-import com.yueqianxinxu.mobilervc.domain.MIT_NOTICE
+import com.yueqianxinxu.mobilervc.domain.LICENSE_NOTICE
 import com.yueqianxinxu.mobilervc.domain.REPO_URL
 import com.yueqianxinxu.mobilervc.domain.PreModelState
 import com.yueqianxinxu.mobilervc.domain.RvcModel
@@ -1139,7 +1139,7 @@ private fun AboutFooter(modifier: Modifier = Modifier) {
         }
         Spacer(Modifier.height(9.dp))
         Text(
-            text = MIT_NOTICE,
+            text = LICENSE_NOTICE,
             color = TextSecondary.copy(alpha = 0.78f),
             fontSize = 9.sp,
             lineHeight = 14.sp,
